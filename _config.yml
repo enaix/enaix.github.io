@@ -60,7 +60,7 @@ defaults:
     values:
       is_page: true
   - scope:
-      path: "thought*/**/*.md"
+      path: "_thought*/**/*.md"
     values:
       sitemap: false
 
