@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /links/
+Disallow: /static/
+Disallow: /rss/
+
+Sitemap: https://enaix.github.io/sitemap.xml
