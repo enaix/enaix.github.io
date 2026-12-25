@@ -59,6 +59,10 @@ defaults:
       type: pages
     values:
       is_page: true
+  - scope:
+      path: "thought*/**/*.md"
+    values:
+      sitemap: false
 
 # Exclude from processing.
 # The following items will not be processed, by default.
@@ -79,3 +83,5 @@ defaults:
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
+exclude:
+  - bundle
