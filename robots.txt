@@ -1,5 +1,4 @@
 User-agent: *
-Disallow: /links/
 Disallow: /static/
 Disallow: /rss/
 
