@@ -315,6 +315,12 @@ main {
   min-height: 40%;
 }
 
+.matrix-info-thought {
+  // margin-top: auto;
+  margin-bottom: 10px;
+  height: 60%;
+}
+
 .matrix-title {
   font-weight: bold;
   margin: 5px 0;
@@ -324,6 +330,12 @@ main {
 .matrix-subtitle {
   font-weight: lighter;
   display: block;
+}
+
+.matrix-subtitle-thought {
+  font-weight: lighter;
+  display: block;
+  min-height: 40%;
 }
 
 .matrix-link {
@@ -551,8 +563,10 @@ main {
 }
 
 
-.page-title-thought { position: relative; background-repeat: no-repeat; background-size: 0; padding-top: 100px; }
-.page-title-thought::before { content: ""; position: absolute; top: 0; left: 0; background-image: inherit; background-position: 0 0; background-size: 100%; filter: invert(100%) brightness(30%); width: 100%; height: 70%; z-index: -1; }
+.page-title-thought { position: relative; background-repeat: no-repeat; background-size: 0; padding-top: 100px; transition: padding-top 1s; }
+.page-title-thought::before { content: ""; position: absolute; top: 0; left: 0; background-image: inherit; background-position: 0 0; background-size: 100%; filter: invert(100%) brightness(30%); width: 100%; height: 70%; z-index: -1; transition: height 1s, filter .3s; }
+.page-title-thought:hover::before { filter: none!important; height: 100%!important; }
+.page-title-thought:hover { padding-top: 300px; }
 
 
 .no-before::before {

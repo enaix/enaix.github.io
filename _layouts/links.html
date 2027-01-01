@@ -11,9 +11,9 @@ layout: default
 {%- for th in site.thoughts -%}
 <!--<p><a href="{{ th.url | relative_url }}">{{ th.title }}</a></p>-->
   <div class="col-img" style="background-image: url({{ th.img_preview }});" id="matrix_{{ th.name_short }}">
-    <div class="matrix-info">
-      <span class="matrix-title">{{ th.title }}</span>
-      <span class="matrix-subtitle">{{ th.bottom_text }}</span>
+    <div class="matrix-info-thought">
+      <span class="matrix-title">{{ th.title | replace: '/', '/<br>' }}</span>
+      <span class="matrix-subtitle-thought">{{ th.bottom_text }}</span>
       <div class="matrix-link">
         <span class="go-left">&gt;</span><a href="{{ th.url | relative }}" class="go-link-wrapper"><span>open </span> <span class="go-link-no-hover">{{ th.name_short }}</span></a><span class="go-right">&lt;</span>
       </div>
